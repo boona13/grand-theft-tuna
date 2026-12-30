@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Grand Theft Tuna</title>
+<meta name="description" content="A very stupid crime game. You are a fat cat. Your partner is a pigeon. The police are dogs, so bring a tennis ball. Free, in your browser.">
+<link rel="canonical" href="https://boona13.github.io/grand-theft-tuna/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#2b0e42">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Grand Theft Tuna: Vice Kitty">
+<meta property="og:description" content="A very stupid crime game. You are a fat cat. Your partner is a pigeon. The police are dogs, so bring a tennis ball. Free, in your browser.">
+<meta property="og:url" content="https://boona13.github.io/grand-theft-tuna/">
+<meta property="og:image" content="https://boona13.github.io/grand-theft-tuna/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Grand Theft Tuna: Vice Kitty">
+<meta name="twitter:description" content="A very stupid crime game. You are a fat cat. Your partner is a pigeon. The police are dogs, so bring a tennis ball. Free, in your browser.">
+<meta name="twitter:image" content="https://boona13.github.io/grand-theft-tuna/card.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Yellowtail&family=Barlow+Condensed:wght@500;700;800&family=Playfair+Display:wght@800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="Game view"></canvas>
+<div id="fx-cone" class="off"></div>
+<div id="world-text" aria-hidden="true"></div>
+
+<div id="hud" class="off">
+  <div id="help" class="off" role="status"></div>
+  <div id="mirror" class="off"><span>Objects in mirror are holding your dinner</span><p class="off"></p></div>
+  <div id="meter" class="off"><span></span><div><i></i></div></div>
+  <div id="tr">
+    <div id="clock">5:04 PM</div>
+    <div id="cash">$0</div><div id="cash-l">in damages</div>
+    <div id="stars" aria-label="Wanted level"></div>
+    <div id="star-l"></div>
+    <div id="gun" class="off"><img alt=""><div><b></b><span></span><i><u></u></i></div></div>
+  </div>
+  <div id="trick" class="off" aria-live="polite"><p></p><b></b><div></div></div>
+  <div id="bl">
+    <canvas id="map" width="300" height="300" aria-label="Map"></canvas>
+    <div id="dig"><i></i></div><div id="dig-l">Dignity</div>
+  </div>
+  <div id="radio" class="off"><b></b><span></span></div>
+  <div id="tok" class="off"><div id="tok-h"><b id="tok-u"></b><span>Live</span></div><div id="tok-c"></div><p id="tok-t"></p><em><i>♥</i><u id="tok-v"></u></em></div>
+  <div id="poster" class="off"><b>Wanted</b><canvas width="220" height="200" aria-label="Police sketch"></canvas><span></span><small>Reward: one (1) belly rub</small></div>
+  <div id="phone" class="off"><b></b><p></p></div>
+  <div id="zone" class="off"></div>
+  <div id="prompt" class="off"><kbd>F</kbd><span></span></div>
+  <div id="subs" aria-live="polite"></div>
+</div>
+
+<div id="ff">Hold <kbd>Space</kbd> to skip</div>
+<div id="bigmap" class="off"><canvas aria-label="Map of the city"></canvas><p>Pick a place to mark it. <button>Close</button><br><i style="background:#ffe23f"></i>Story <i style="background:#ff3e6e"></i>Rampage <i style="background:#ff8a1f"></i>Turf war <i style="background:#23b7ff"></i>Hot car <i style="background:#8fe0ff"></i>Dog spa (bad)</p></div>
+<div id="paper" class="off"><div>The Vice Kitty Herald</div><h2></h2><p>Page 1. Also page 2. He was very busy.</p></div>
+<div id="badge" class="off"><small>Added to criminal record</small><b></b><span></span></div>
+<div id="card" class="off"><h2></h2><p></p><small></small></div>
+<div id="bars"></div>
+<div id="tag" class="off"><b>Don<br>Whiskers</b><span>Cat. Suspect. Hungry.</span></div>
+<div id="fade"></div>
+<div id="credits" class="off"><div></div></div>
+
+<div id="touch" class="off">
+  <div id="stick"><i></i></div>
+  <button id="b-act" type="button">Slap</button><button id="b-jump" type="button">Jump</button><button id="b-use" type="button">Use</button>
+  <button id="b-charm" type="button">Meow</button><button id="b-swap" type="button">Swap</button>
+</div>
+<button id="b-pause" type="button" class="off" aria-label="Pause">II</button>
+
+<main id="title">
+  <div id="logo"><h1><span>Grand Theft</span> Tuna</h1><em>Vice Kitty</em></div>
+  <div id="start">
+    <p id="blurb">A cat. A pigeon. A whole city to ruin.</p>
+    <button id="go" type="button" disabled>Loading the crime…</button>
+    <button id="cont" type="button" class="off">Continue</button>
+    <p id="tip"></p>
+  </div>
+  <div id="rating"><b>M</b><span>for <i>Meow</i><br>Loaded bananas, bad driving, one censored butt</span></div>
+</main>
+
+<div id="pause" class="off" role="dialog" aria-label="Paused">
+  <section>
+    <h2>Paused</h2><p>Don is asleep now. This could take 14 hours.</p>
+    <button id="resume" type="button">Wake him up</button>
+    <div class="row"><label for="vol">Volume</label><input id="vol" type="range" min="0" max="100" value="80"></div>
+    <div class="row"><label for="voices">Spoken voices</label><input id="voices" type="checkbox" checked></div>
+    <div class="row"><label for="jump-m">Go to</label><select id="jump-m"></select></div>
+    <details id="rec-d"><summary>Criminal record: <b id="rec-n"></b></summary><ul id="rec"></ul></details>
+    <p id="keys-t">Stick: walk, fly, steer. Push it all the way for zoomies. Drag the screen to look around. The buttons say what they do. Tap the small map for the big one. In a car: stick up is gas, stick down is the brake.</p>
+    <table><tbody>
+      <tr><td><kbd>W A S D</kbd></td><td>Walk, fly, drive (<kbd>S</kbd> is the brake)</td></tr><tr><td><kbd>E</kbd> or click</td><td>Slap, bomb or shoot</td></tr><tr><td><kbd>X</kbd> or wheel</td><td>Change the gun</td></tr>
+      <tr><td><kbd>Space</kbd></td><td>Jump, flap, honk</td></tr><tr><td><kbd>Space</kbd> in the air</td><td>Flip (also in a car)</td></tr><tr><td><kbd>Shift</kbd></td><td>Zoomies. In a car: drift</td></tr><tr><td><kbd>M</kbd></td><td>Map of the city</td></tr>
+      <tr><td><kbd>F</kbd></td><td>Steal, hide, ride. Pigeon: tricks</td></tr><tr><td><kbd>Q</kbd></td><td>Look innocent, or call 40 pigeons</td></tr>
+      <tr><td><kbd>C</kbd></td><td>Switch between cat and pigeon</td></tr><tr><td><kbd>R</kbd></td><td>Change the radio</td></tr><tr><td>Drag</td><td>Look around</td></tr>
+    </tbody></table>
+  </section>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/soundmap.js"></script>
+<script src="js/samples.js"></script>
+<script src="js/jokes.js"></script>
+<script src="js/post.js"></script>
+<script src="js/world.js"></script>
+<script src="js/town.js"></script>
+<script src="js/actors.js"></script>
+<script src="js/cat.js"></script>
+<script src="js/zoo.js"></script>
+<script src="js/folk.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/play.js"></script>
+<script src="js/guns.js"></script>
+<script src="js/tricks.js"></script>
+<script src="js/story.js"></script>
+<script src="js/getaway.js"></script>
+<script src="js/coons.js"></script>
+<script src="js/city.js"></script>
+<script src="js/heist.js"></script>
+<script src="js/action.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

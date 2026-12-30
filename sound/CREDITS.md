@@ -1,0 +1,221 @@
+# Where the sounds come from
+
+## Sound effects
+203 real recordings from Freesound (https://freesound.org). Every one of them is marked
+CC0 / public domain (creativecommons.org/publicdomain/zero/1.0) on its page. They were cut,
+levelled and packed into effects.mp3.
+
+- Dog bark2.wav: https://freesound.org/s/9032/
+- SPLASH.wav: https://freesound.org/s/9508/
+- Single Heartbeat Clean HQ_BeatSmith.wav: https://freesound.org/s/22440/
+- little parp.wav: https://freesound.org/s/26793/
+- smallcrowd.wav: https://freesound.org/s/32260/
+- heavy.burst.wav: https://freesound.org/s/39071/
+- record_scratch.wav: https://freesound.org/s/43404/
+- horn.wav: https://freesound.org/s/54086/
+- Splattt.mp3: https://freesound.org/s/55234/
+- SWOSH-01 44.1kHz: https://freesound.org/s/59988/
+- Whoosh: https://freesound.org/s/60013/
+- Boink_v3.wav: https://freesound.org/s/61847/
+- kitten20.wav: https://freesound.org/s/64015/
+- police2.wav: https://freesound.org/s/70938/
+- record_scratch.wav: https://freesound.org/s/71853/
+- Seagull trill and whine.wav: https://freesound.org/s/75195/
+- growl6.wav: https://freesound.org/s/77637/
+- Splat!.wav: https://freesound.org/s/87535/
+- Tires Squeaking.aif: https://freesound.org/s/104026/
+- cat meow: https://freesound.org/s/110011/
+- FX dramatic music.wav: https://freesound.org/s/115139/
+- Ryan_Cheesy_Rimshot.flac: https://freesound.org/s/115813/
+- 23_Two_Spritzes.wav: https://freesound.org/s/118815/
+- Dog Whine 5.wav: https://freesound.org/s/118970/
+- aww.wav: https://freesound.org/s/124996/
+- Tank fire Mixed.wav: https://freesound.org/s/127845/
+- crickets: https://freesound.org/s/129678/
+- cat screech.wav: https://freesound.org/s/131262/
+- Rimshot (sweet): https://freesound.org/s/132418/
+- Glass Break: https://freesound.org/s/141563/
+- catHisses1.wav: https://freesound.org/s/146963/
+- catAttack.wav: https://freesound.org/s/146972/
+- Clank Car Crash Collision: https://freesound.org/s/151624/
+- Beating wings of a pigeon: https://freesound.org/s/153277/
+- Winchester Rifle Cock Reload.wav: https://freesound.org/s/153560/
+- Dog single howl: https://freesound.org/s/155322/
+- catmeow1: https://freesound.org/s/156643/
+- A squeaking goose: https://freesound.org/s/160686/
+- LBS_FX DOG Small Alert Bark001.wav: https://freesound.org/s/163459/
+- Heavy Machine Gun: https://freesound.org/s/165394/
+- sea gulls.wav: https://freesound.org/s/166703/
+- Car Horn.wav: https://freesound.org/s/170243/
+- sheep 3.mp3: https://freesound.org/s/171149/
+- sheep 2.mp3: https://freesound.org/s/171151/
+- wah wah sad trombone.wav: https://freesound.org/s/175409/
+- Explosion: https://freesound.org/s/182429/
+- Piano Cord.wav: https://freesound.org/s/183500/
+- Cash Register Fake.wav: https://freesound.org/s/184438/
+- Helicopter Loop.flac: https://freesound.org/s/187678/
+- drumroll.wav: https://freesound.org/s/191718/
+- Cat Screams: https://freesound.org/s/191938/
+- thunder: https://freesound.org/s/193170/
+- surf waves seagulls australia: https://freesound.org/s/201284/
+- man scream.ogg: https://freesound.org/s/203594/
+- pigeon_take_off: https://freesound.org/s/207387/
+- Gasp.wav: https://freesound.org/s/207779/
+- Cash Register Purchase: https://freesound.org/s/209578/
+- SPLASH (by blaukreuz): https://freesound.org/s/212143/
+- Breaking a glass bottle: https://freesound.org/s/212698/
+- Breaking a Vase (remix): https://freesound.org/s/214336/
+- Female-Wilhelm-Scream-Audacity.mp3: https://freesound.org/s/219149/
+- Wilhelm 1.wav: https://freesound.org/s/219453/
+- Man shout like a goat.wav: https://freesound.org/s/220823/
+- Wounded man scream: https://freesound.org/s/221544/
+- CAT SCREAM: https://freesound.org/s/222590/
+- FX_Dog Barking.wav: https://freesound.org/s/231762/
+- Pig - Scream 5 - 96kHz.wav: https://freesound.org/s/233151/
+- Pig - Grunt and Squeal 4 - 96kHz.wav: https://freesound.org/s/233177/
+- sqeeeek_sheep.wav: https://freesound.org/s/237103/
+- Car Crash: https://freesound.org/s/237375/
+- Squeeze Toy.mp3: https://freesound.org/s/240015/
+- hiss.wav: https://freesound.org/s/241562/
+- quack.wav: https://freesound.org/s/242664/
+- TaDa!.aif: https://freesound.org/s/256128/
+- WomanScream.wav: https://freesound.org/s/261419/
+- Seagull single call: https://freesound.org/s/263786/
+- horse neigh shortened.wav: https://freesound.org/s/269571/
+- Car peels off: https://freesound.org/s/271337/
+- Male Scream: https://freesound.org/s/272023/
+- Thrown Object: https://freesound.org/s/272065/
+- Moo.wav: https://freesound.org/s/275154/
+- Single Dog Bark: https://freesound.org/s/277058/
+- small fart.wav: https://freesound.org/s/324453/
+- Crowd shock.wav: https://freesound.org/s/324898/
+- Monkey screaming.wav: https://freesound.org/s/325549/
+- Motor Loop.wav: https://freesound.org/s/325808/
+- Fast Collision: https://freesound.org/s/332056/
+- Cheer 2.wav: https://freesound.org/s/333404/
+- Cat Meowing: https://freesound.org/s/333916/
+- BigGun.wav: https://freesound.org/s/342184/
+- hiss2.wav: https://freesound.org/s/343927/
+- Dark Chords: https://freesound.org/s/344722/
+- Male_Nooo_02: https://freesound.org/s/345466/
+- Body fall_01.wav: https://freesound.org/s/346695/
+- Chihuahua Puppy Whine: https://freesound.org/s/350593/
+- Small dog.wav: https://freesound.org/s/351876/
+- Woosh (stick swung in the air): https://freesound.org/s/352719/
+- Weirdo Scream.wav: https://freesound.org/s/353086/
+- Frog croaking sound effect: https://freesound.org/s/354132/
+- splat.ogg: https://freesound.org/s/360942/
+- #5 Metal Bang.wav: https://freesound.org/s/364786/
+- slap.wav: https://freesound.org/s/368298/
+- Silenced Gunshot.wav: https://freesound.org/s/369781/
+- Sitcom Laughter with Applause, Small Audience: https://freesound.org/s/371562/
+- Chime Notification: https://freesound.org/s/380482/
+- Slap - Cartoony: https://freesound.org/s/383201/
+- Dog_Barking.wav: https://freesound.org/s/386766/
+- 1911 Reload: https://freesound.org/s/396331/
+- Gorillaschrei.wav: https://freesound.org/s/397054/
+- Splash: https://freesound.org/s/398032/
+- gagging: https://freesound.org/s/399290/
+- Girl Screaming_01.wav: https://freesound.org/s/400183/
+- Frying Pan Hit.wav: https://freesound.org/s/401706/
+- Pistol Cock.wav: https://freesound.org/s/405538/
+- cat meow short: https://freesound.org/s/412017/
+- shotgun with clink.mp3: https://freesound.org/s/418435/
+- single quack from a duck: https://freesound.org/s/418509/
+- Crash.wav: https://freesound.org/s/420356/
+- Barking 4.wav: https://freesound.org/s/420447/
+- Barking 1.wav: https://freesound.org/s/420450/
+- Car horn beep beep two beeps honk honk: https://freesound.org/s/423990/
+- Spray bottel .wav: https://freesound.org/s/426776/
+- Car Honking: https://freesound.org/s/434878/
+- Metallic Clang: https://freesound.org/s/435681/
+- Cat Meow: https://freesound.org/s/436541/
+- G39-03-Cartoon Boings.wav: https://freesound.org/s/438620/
+- Big Water Splash: https://freesound.org/s/442773/
+- Gun Cock.wav: https://freesound.org/s/442847/
+- Pig Oink: https://freesound.org/s/442906/
+- Mud Splat: https://freesound.org/s/445109/
+- Cartoon Splat: https://freesound.org/s/445117/
+- Thud / Falling on wooden floor / Snapping, breaking neck: https://freesound.org/s/447922/
+- Cute Kitten Meow: https://freesound.org/s/448084/
+- Cat Purring: https://freesound.org/s/449926/
+- Small applause: https://freesound.org/s/462362/
+- Owl Hoot: https://freesound.org/s/465697/
+- lion.wav: https://freesound.org/s/467762/
+- Squeaky Toy #1: https://freesound.org/s/468443/
+- Police siren: https://freesound.org/s/469411/
+- thunder3.ogg: https://freesound.org/s/475094/
+- R01-28-Pigeon Coos.wav: https://freesound.org/s/479589/
+- R21-51-Slide Whistle.wav: https://freesound.org/s/480010/
+- R16-03-Audience Laughing.wav: https://freesound.org/s/480770/
+- Squeaky Toy #4: https://freesound.org/s/483922/
+- Small dog bark: https://freesound.org/s/484297/
+- small group applauding (48/24): https://freesound.org/s/484513/
+- Cat Hissing: https://freesound.org/s/485952/
+- glass_slide 06.wav: https://freesound.org/s/489757/
+- Phone vibration: https://freesound.org/s/515295/
+- Horse: https://freesound.org/s/521246/
+- Rocket Launch: https://freesound.org/s/521377/
+- perfect-fart.mp3: https://freesound.org/s/523467/
+- Suction Pop: https://freesound.org/s/523687/
+- Elephant Trumpets Growls.flac: https://freesound.org/s/527845/
+- pigeons_fly away_ wing flaps_CsG: https://freesound.org/s/528250/
+- Silenced Shot: https://freesound.org/s/528262/
+- Hit with frying pan.mp3: https://freesound.org/s/529567/
+- Pigeons flying: https://freesound.org/s/532180/
+- pouring cat food into bowl.wav: https://freesound.org/s/534270/
+- shaking cat food container.wav: https://freesound.org/s/534272/
+- Perfume Bottle Spray: https://freesound.org/s/536407/
+- Windowcleaner Spray 02: https://freesound.org/s/536410/
+- Frog.ogg: https://freesound.org/s/536759/
+- Glass.ogg: https://freesound.org/s/536763/
+- Tire.ogg: https://freesound.org/s/536769/
+- Slap hit on the face or shoulder: https://freesound.org/s/539163/
+- Boing 2: https://freesound.org/s/540790/
+- awwwww.mp3: https://freesound.org/s/547589/
+- Duck quacking.mp3: https://freesound.org/s/558858/
+- Huge Slap in the Face: https://freesound.org/s/564230/
+- Plate Break 1.wav: https://freesound.org/s/565642/
+- Car Crash (with Glass): https://freesound.org/s/592388/
+- Blop sound: https://freesound.org/s/609207/
+- Bottle Squirt.wav: https://freesound.org/s/630484/
+- Crowd gasp.wav: https://freesound.org/s/635110/
+- Cartoon gun launcher sound: https://freesound.org/s/635125/
+- WATRFlow_ Fire Hydrant Flushing to street MS RAW 02.wav: https://freesound.org/s/637124/
+- racoon gecker.wav: https://freesound.org/s/637445/
+- pigeon territorial coo.wav: https://freesound.org/s/649390/
+- Cat meow 1: https://freesound.org/s/668817/
+- Cat trill 4: https://freesound.org/s/668825/
+- Bwack.mp3: https://freesound.org/s/673255/
+- S30-13 Vicious alley cat fight.wav: https://freesound.org/s/675401/
+- S24-24 Comedy cartoon cork pop.wav: https://freesound.org/s/676000/
+- S34-17 Wacky comedy bit; steam spraying out of ears.wav: https://freesound.org/s/676006/
+- Cat Growling and Hissing: https://freesound.org/s/679954/
+- goat.mp3: https://freesound.org/s/683259/
+- Moo 3 - Moo Moo the Cow: https://freesound.org/s/700380/
+- Pushing glass across table: https://freesound.org/s/708074/
+- Sheep baaing 5 - Norwegian sheep expressing itself concisely: https://freesound.org/s/710300/
+- *squeak*: https://freesound.org/s/722772/
+- Small Dog Cry: https://freesound.org/s/735365/
+- Domestic Dove Coo: https://freesound.org/s/735366/
+- Alien goat screaming sound effect: https://freesound.org/s/737271/
+- WD-40 quarter Full - Squirt 1: https://freesound.org/s/739476/
+- shotgun shoot: https://freesound.org/s/773873/
+- whoosh 1 short: https://freesound.org/s/803773/
+- goose honk: https://freesound.org/s/805297/
+- Wilhelm Scream: https://freesound.org/s/813308/
+- Pop Gun: https://freesound.org/s/814305/
+- Rocket Launch: https://freesound.org/s/840511/
+- Hard Glass Break 2: https://freesound.org/s/861043/
+- Mules - Mule; Neigh and Short Bray, Take 2: https://freesound.org/s/868304/
+
+## Music
+From FreePD, public domain (CC0). Files: https://archive.org/details/freepd
+
+- Bryan Teoh: Soundtrack From the Starcourt Mall, Managing Mischief, Going Bananas, Busybody, Spring Chicken, Wakka Wakka
+- Rafael Krux: Creepy Comedy
+- FreePD, "Anonymous for Good Reasons": Cha-Cha Ender
+
+## Voices
+The people are not real people. The lines were spoken by Kokoro-82M, an open text-to-speech
+model (Apache 2.0, https://huggingface.co/hexgrad/Kokoro-82M).
